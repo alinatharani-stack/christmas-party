@@ -186,12 +186,14 @@
     </div>
   </section>
 
+  <p class="where" style="margin:26px 0 0"><a class="btn ghost" href="https://open.spotify.com/search/the%20most%20wonderful%20time%20of%20the%20year" target="_blank" rel="noopener">🎶 Play our song on Spotify</a></p>
   <footer>Made with ♥ and a lot of tinsel</footer>
 </main>
 
 <script>
 /* ============ EDIT THESE ============ */
-const HOUSE_ADDRESS = "YOUR HOUSE ADDRESS HERE";   // used for the Google Maps button
+const HOUSE_ADDRESS = "1102, 11th Floor, Central Tower, Block 7, Clifton, Karachi";
+const MAP_QUERY = "Central Tower, Block 7, Clifton, Karachi";
 const SHOW_ADDRESS_TEXT = true;
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxl03QubwrttZGHjkfruT3GfkdXCGqXmyrKQO57Eq-Tjf0uivuWVrjspQeHQ2O3pG4g_Q/exec";   // paste your Google Apps Script web app URL here (ends in /exec)                     // show the address under the button
 /* ==================================== */
@@ -216,7 +218,7 @@ const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxl03QubwrttZGHjkfru
 /* maps link */
 (function(){
   const link=document.getElementById('mapLink');
-  link.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(HOUSE_ADDRESS);
+  link.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(MAP_QUERY);
   const t=document.getElementById('addrText');
   if(SHOW_ADDRESS_TEXT) t.textContent=HOUSE_ADDRESS; else t.remove();
 })();
